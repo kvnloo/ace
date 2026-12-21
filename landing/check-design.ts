@@ -7,6 +7,7 @@ const landing = read('components/AtlasLanding.tsx');
 const nav = read('components/NavBar.tsx');
 const specs = read('components/Specifications.tsx');
 const app = read('App.tsx');
+const contact = read('components/ContactExperience.tsx');
 const css = read('styles/ace.css');
 const html = read('index.html');
 
@@ -16,13 +17,13 @@ const requireText = (source: string, pattern: RegExp, message: string) => {
 
 requireText(landing, /ace-core/, 'landing must keep the human-centered system core');
 requireText(landing, /ace-loop-rail/, 'landing must expose the full feedback loop as a visible rail');
-requireText(landing, /ace-signal-band/, 'landing must keep the high-contrast signal band');
+requireText(landing, /ace-signal-field/, 'landing must keep the quiet operating-beliefs field');
 requireText(landing, /ace-paper-section/, 'landing must keep the high-contrast paper proof interlude');
 requireText(landing, /The facility is the environment/, 'landing must retain the top-level ACE thesis');
 requireText(nav, /ace-wordmark/, 'navigation must use ACE editorial chrome');
 requireText(nav, /aria-current/, 'navigation must expose current-page state accessibly');
 requireText(specs, /ace-spec-grid/, 'spec page must use the editorial matrix');
-requireText(app, /ace-contact-layout/, 'contact page must use the editorial collaboration surface');
+requireText(contact, /ace-contact-layout/, 'contact page must use the editorial collaboration surface');
 requireText(app, /ace-campus-shell/, 'campus must use the shared ACE visual system');
 
 requireText(css, /Barlow Condensed/, 'display typography token missing');
@@ -70,7 +71,7 @@ console.log(JSON.stringify({
     'loop rail',
     'poster-scale hero signature',
     'paper proof interlude',
-    'signal band',
+    'quiet signal field',
     'responsive mobile',
     'reduced motion',
     'editorial specs',
