@@ -151,7 +151,7 @@ jobs:
 
       - name: Upload live browser receipts
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ace-live-visual-smoke
           path: artifacts/live-visual-smoke
